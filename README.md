@@ -132,3 +132,18 @@ To use Artificial Intelligence and Deep Learning to make crop disease identifica
 ---
 
 **Developed with ❤️ to support smarter agriculture.**
+
+## 📸 Application Screenshots
+
+### Home Page
+![AI CropCare Home Page](home_page.png)
+
+### Application Interface
+![AI CropCare Interface](image.png)
+
+### Disease Detection
+![Disease Detection](image-1.png)
+
+## 🌐 Live Application
+
+[Click here to use AI CropCare](https://aicrop-disease-detection-mrf9s9kaamcew6dxyxdngc.streamlit.app/)
