@@ -115,7 +115,7 @@ AIcrop-disease-detection/
 ## 👩‍💻 Team Members
 
 - **Tanu Parmar** – Developer
-- **[Prerna Jaiswal]** – Developer
+- **Prerna Jaiswal** – Developer
 
 ## 🔮 Future Improvements
 
