@@ -2,10 +2,10 @@
 
 ### An Intelligent Multi-Crop Disease Detection and Agricultural Advisory Platform
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-red?logo=streamlit)](https://aicrop-disease-detection-mrf9s9kaamcew6dxyxdngc.streamlit.app/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-green?logo=streamlit)](https://aicrop-disease-detection-mrf9s9kaamcew6dxyxdngc.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange?logo=tensorflow)
-![License](https://img.shields.io/badge/License-MIT-green)
+![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit)
 
 ## 🌾 About the Project
 
@@ -17,16 +17,17 @@ Its main objective is to support early disease identification and provide useful
 
 ## ✨ Key Features
 
-- **Image-Based Disease Detection:** Upload crop leaf images for disease prediction.
+- **Image-Based Disease Detection:** Upload crop leaf images to identify possible diseases.
 - **Multi-Crop Support:** Supports multiple crop categories.
-- **38 Disease Classes:** CNN model trained to identify 38 disease classes.
+- **38 Disease Classes:** Deep Learning CNN model supporting 38 classes.
 - **Disease Information:** Displays information about detected crop conditions.
 - **Agricultural Advisory:** Provides relevant disease-related guidance.
 - **Interactive Interface:** Easy-to-use Streamlit application.
+- **Live Deployment:** Accessible through a web browser.
 
-## 🌿 Supported Crops
+## 🌱 Supported Crops
 
-The platform supports multiple crop categories, including:
+The application supports multiple crop categories, including:
 
 - Apple
 - Blueberry
@@ -34,18 +35,7 @@ The platform supports multiple crop categories, including:
 - Corn (Maize)
 - Grape
 - Orange / Citrus
-- And other supported crop categories.
-
-## 🖥️ Application Screenshots
-
-### Home Page
-![AI CropCare Home Page](home_page.png)
-
-### Application Interface
-![AI CropCare Interface](image.png)
-
-### Disease Detection
-![Disease Detection](image-1.png)
+- Other supported crop categories.
 
 ## 🛠️ Technology Stack
 
@@ -53,60 +43,49 @@ The platform supports multiple crop categories, including:
 |---|---|
 | Programming Language | Python |
 | Machine Learning | TensorFlow, Keras |
-| Deep Learning | Convolutional Neural Network |
+| Deep Learning | Convolutional Neural Network (CNN) |
 | Image Processing | OpenCV |
-| Data Processing | NumPy, Scikit-learn |
-| Backend | FastAPI |
-| Database | SQLite, SQLAlchemy |
-| Frontend | Streamlit |
+| Data Processing | NumPy |
+| Web Framework | Streamlit |
+| Version Control | Git, GitHub |
 
-## 📂 Project Structure
+## 🖥️ Application Screenshots
 
-```text
-AIcrop-disease-detection/
-│
-├── backend/
-│   └── app/
-│       ├── api/
-│       ├── schemas/
-│       └── services/
-│
-├── CROP_PREDICTION.ipynb
-├── Test_Plant_disease.ipynb
-├── disease_data.py
-├── main.py
-├── modal.py
-├── test_model.py
-├── requirements.txt
-├── README.md
-├── home_page.png
-├── image.png
-└── image-1.png
-```
+### 1. Home Page
+
+![AI CropCare Home Page](home_page.png)
+
+### 2. Application Interface
+
+![AI CropCare Interface](image.png)
+
+### 3. Disease Detection
+
+![Disease Detection](image-1.png)
 
 ## ⚙️ Installation and Setup
 
 Follow these steps to run the project locally.
 
-**1. Clone the repository**
+**Step 1: Clone the Repository**
 
 ```bash
 git clone https://github.com/TanuParmar1909/AIcrop-disease-detection.git
 ```
 
-**2. Open the project folder**
+**Step 2: Open the Project Folder**
 
 ```bash
 cd AIcrop-disease-detection
 ```
 
-**3. Create a virtual environment**
+**Step 3: Create a Virtual Environment**
 
 ```bash
 python -m venv venv
 ```
 
-**4. Activate the virtual environment**
+**Step 4: Activate the Virtual Environment**
 
 Windows:
 
@@ -114,23 +93,25 @@ Windows:
 venv\Scripts\activate
 ```
 
-**5. Install dependencies**
+**Step 5: Install Dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**6. Run the Streamlit application**
+**Step 6: Run the Application**
 
 ```bash
 streamlit run main.py
 ```
 
+*Note: Ensure that the model files and required dependencies are available before running the application.*
+
 ## 🌐 Live Application
 
-Try the deployed application here:
+🚀 **Try AI CropCare Online:**
 
-[🚀 Open AI CropCare – Live Demo](https://aicrop-disease-detection-mrf9s9kaamcew6dxyxdngc.streamlit.app/)
+[Open AI CropCare – Live Demo](https://aicrop-disease-detection-mrf9s9kaamcew6dxyxdngc.streamlit.app/)
 
 ## 🎯 Project Objective
 
@@ -138,17 +119,17 @@ To use Artificial Intelligence and Deep Learning to make crop disease identifica
 
 ## 👩‍💻 Project Contributors
 
-**Developer 1:** Tanu Parmar
+**Developer 1: Tanu Parmar**
 
 GitHub: [TanuParmar1909](https://github.com/TanuParmar1909)
 
-**Developer 2:** Prerna Jiswal
+**Developer 2: Prerna Jaiswal**
 
-GitHub: [prenakkjaiswal](https://github.com/prenakkjaiswal)
+GitHub: [pranekkajaiswal](https://github.com/prenakkajaiswal)
 
 ## ❤️ Acknowledgement
 
-This project was developed collaboratively with the aim of supporting smarter agriculture through Artificial Intelligence and Deep Learning.
+This project was developed with the aim of supporting smarter agriculture through Artificial Intelligence and Deep Learning.
 
 ---
 
